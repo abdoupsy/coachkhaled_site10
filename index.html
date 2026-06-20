@@ -4,9 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>الكوتش خالد - استشارات التغذية والرشاقة</title>
-    <!-- Google Fonts for professional Arabic typography -->
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <!-- FontAwesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         :root {
@@ -394,7 +392,6 @@
 </head>
 <body>
 
-    <!-- القائمة العلوية -->
     <header>
         <a href="#" class="logo">الكوتش خالد</a>
         <ul class="nav-links">
@@ -405,7 +402,6 @@
         </ul>
     </header>
 
-    <!-- الواجهة الرئيسية -->
     <section class="hero">
         <div class="hero-content">
             <span class="tagline">تدريب وإرشاد غذائي • خسارة وزن • متابعة شخصية</span>
@@ -418,13 +414,11 @@
         </div>
         <div class="hero-image-container">
             <div class="image-frame">
-                <!-- ارفع صورتك باسم me.jpg لتظهر هنا مباشرة -->
                 <img src="me.jpg" alt="الكوتش خالد">
             </div>
         </div>
     </section>
 
-    <!-- قسم آراء المشاركين (رجال وبنات) -->
     <section class="testimonials-section" id="reviews">
         <div class="section-title">
             <h2>قصص نجاح وآراء المشاركين</h2>
@@ -432,7 +426,6 @@
         </div>
 
         <div class="testimonials-grid">
-            <!-- الرأي الأول (بنت) -->
             <div class="testimonial-card">
                 <i class="fas fa-quote-right quote-icon"></i>
                 <p class="testimonial-text">"صراحة مع الكوتش خالد تبدلت حياتي! كنت دايما ندير ريجيم قاسي ونفشل ونكره، بصح معاه تعلمت ناكل صحي وشبعانة ونقصت 14 كيلو والمقاسات تبدلو كامل. المتابعة نتاعو والتحفيز هما كلش."</p>
@@ -445,7 +438,6 @@
                 </div>
             </div>
 
-            <!-- الرأي الثاني (رجل) -->
             <div class="testimonial-card">
                 <i class="fas fa-quote-right quote-icon"></i>
                 <p class="testimonial-text">"أفضل كوتش تعاملت معاه! المتابعة اليومية والنصائح اللي يقدمها خالد خلاتني نخسر 12 كيلو في شهرين بلا ما نحس بالديكوتاج ولا الجوع الحاد. البرنامج كان مرن وبزاف متناسق مع يومياتي."</p>
@@ -458,7 +450,6 @@
                 </div>
             </div>
 
-            <!-- الرأي الثالث (بنت) -->
             <div class="testimonial-card">
                 <i class="fas fa-quote-right quote-icon"></i>
                 <p class="testimonial-text">"البرنامج المخصص نتاع الكوتش خالد ساعدني بزاف نقس في الوزن بعد الولادة وتنظيم هرموناتي. المتابعة جد احترافية والوصفات ساهلين وبنان، ربي يجازيك كوتش!"</p>
@@ -471,7 +462,6 @@
                 </div>
             </div>
 
-            <!-- الرأي الرابع (رجل) -->
             <div class="testimonial-card">
                 <i class="fas fa-quote-right quote-icon"></i>
                 <p class="testimonial-text">"تغيرت علاقتي مع الماكلة تماماً بفضل الكوتش خالد. تعلمت كيفاش ناكل بذكاء ونحسب واش يسحق جسمي وعضلاتي. الخدمة والمتابعة نتاعو في القمة."</p>
@@ -486,7 +476,6 @@
         </div>
     </section>
 
-    <!-- قسم إستمارة المعلومات (مربوط برابط Formspree الخاص بك) -->
     <section class="booking-section" id="coaching-form">
         <div class="section-title">
             <h2>إستمارة الحجز والمعلومات</h2>
@@ -500,20 +489,35 @@
                     <input type="text" id="name" name="name" placeholder="مثال: محمد أو سارة" required>
                 </div>
 
+                <div class="form-group">
+                    <label for="phone">رقم الهاتف (واتساب)</label>
+                    <input type="tel" id="phone" name="phone" placeholder="مثال: 05XXXXXXXX" required>
+                </div>
+
                 <div class="form-row">
                     <div class="form-group">
                         <label for="age">العمر (سنة)</label>
                         <input type="number" id="age" name="age" placeholder="مثال: 26" required>
                     </div>
                     <div class="form-group">
-                        <label for="height">الطول (بالسنتيمتر، مثلاً: 173)</label>
+                        <label for="height">الطول (سم)</label>
                         <input type="number" step="0.1" id="height" name="height" placeholder="مثال: 173" required>
                     </div>
                 </div>
 
                 <div class="form-group">
-                    <label for="weight">الوزن الحالي (بالكيلوغرام)</label>
+                    <label for="weight">الوزن الحالي (كغ)</label>
                     <input type="number" step="0.1" id="weight" name="weight" placeholder="مثال: 80" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="offer">باقة المتابعة المطلوبة</label>
+                    <select id="offer" name="offer" required>
+                        <option value="" disabled selected>اختر باقة المتابعة...</option>
+                        <option value="1_month">متابعة لمدة شهر واحد</option>
+                        <option value="2_months">متابعة لمدة شهرين (توفير)</option>
+                        <option value="3_months_plus">متابعة 3 أشهر أو أكثر (نتائج مضمونة)</option>
+                    </select>
                 </div>
 
                 <div class="form-group">
@@ -533,7 +537,6 @@
         </div>
     </section>
 
-    <!-- قسم التواصل والمواقع -->
     <section class="contact-section" id="contact">
         <div class="section-title">
             <h2>تواصل معي مباشرة</h2>
@@ -541,22 +544,18 @@
         </div>
         
         <div class="social-grid">
-            <!-- رابط الواتساب برقمك الجديد المباشر -->
             <a href="https://wa.me/213559884026" target="_blank" class="social-card whatsapp-card">
                 <i class="fab fa-whatsapp"></i> واتساب
             </a>
-            <!-- رابط التيك توك الجديد نتاعك -->
             <a href="https://tiktok.com/@coachennutrition_perted4" target="_blank" class="social-card tiktok-card">
                 <i class="fab fa-tiktok"></i> تيك توك
             </a>
-            <!-- رابط الإنستغرام نتاعك المعّدل -->
             <a href="https://instagram.com/coachkhaled.nutrition" target="_blank" class="social-card instagram-card">
                 <i class="fab fa-instagram"></i> إنستغرام
             </a>
         </div>
     </section>
 
-    <!-- أسفل الصفحة -->
     <footer>
         <p>&copy; 2026 كوتش خالد للتغذية والرشاقة. جميع الحقوق محفوظة.</p>
     </footer>
